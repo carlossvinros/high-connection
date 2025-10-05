@@ -1,0 +1,12 @@
+
+# dependências
+node_modules/
+**/node_modules/
+
+# ignorar pasta front antiga
+exo-analytica/
+# comuns
+**/node_modules/
+**/.vite/
+dist/
+build/
